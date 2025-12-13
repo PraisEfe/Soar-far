@@ -1,4 +1,5 @@
-
+import leftButton from "./assets/left.jpg";
+import rightButton from "./assets/right.png";
 
 export default function Header({leftScroll, rightScroll, ...props}){
 
@@ -9,10 +10,10 @@ export default function Header({leftScroll, rightScroll, ...props}){
                 <h1 className = "header">{props.heading}</h1>
                 <div className="nav-buttons">
                     <button className="left-click" onClick = {leftScroll} >
-                        <img src="src/assets/left.jpg" alt="" />
+                        <img src= {leftButton} alt="left button" />
                     </button>
                     <button className= "right-click" onClick = {rightScroll}>
-                        <img src="src/assets/right.png" alt="" />
+                        <img src= {rightButton} alt="right button" />
                     </button>
                 </div>
             </div>

@@ -1,3 +1,5 @@
+import landMark from "./assets/landmark.jpg"
+
 function Display(){
 
 
@@ -10,7 +12,7 @@ function Display(){
             </div>
 
             <div className="landmark"> 
-                <img src="src/assets/landmark.jpg" alt="landmark" />
+                <img src = {landMark} alt="landmark" />
             </div>
         </div>
     )

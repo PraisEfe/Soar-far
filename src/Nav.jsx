@@ -1,4 +1,4 @@
-
+import logo from "./assets/logo.png";
 function Component(){
 
     const nav = ["Product", "Features", "Pricing", "Company"];
@@ -7,7 +7,7 @@ function Component(){
     return(
         <div className="navbar"> 
             <div className="logo">
-                <img src="src/assets/logo.png" alt="logo" />
+                <img src= {logo}alt="logo" />
                 <p>Soar-far</p>
              </div>
 

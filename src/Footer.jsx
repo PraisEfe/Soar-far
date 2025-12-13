@@ -1,4 +1,5 @@
-
+import xLogo from "./assets/X.png";
+import igLogo from "./assets/IG.png";
 function Footer(){
 
     const service = ["Flight", "Hotel", "Visa", "Deals", "Rent"];
@@ -30,8 +31,8 @@ function Footer(){
 
             <div className="socials">
                 <div className="icons">
-                    <img src="src/assets/X.png" alt="" />
-                    <img src="src/assets/IG.png" alt="" />
+                    <img src={xLogo} alt="" />
+                    <img src={igLogo}alt="" />
                 </div>
 
                 <p>Soar_Far_inc</p>

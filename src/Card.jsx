@@ -1,6 +1,7 @@
 import fullStar from "./assets/Star.png";
 import halfStar from "./assets/Half-star.png";
-import emptyStar from "./assets/Empty-star.png"
+import emptyStar from "./assets/Empty-star.png";
+import logo from "./assets/logo.png";
 
 function Card({picture, location, price, starRating }){
 
@@ -25,12 +26,6 @@ function Card({picture, location, price, starRating }){
                                         return <img key = {i} src = {emptyStar} alt = "empty star" />
                                     }
                                 })}
-
-                                {/* <img src={fullStar} alt="star" />
-                                <img src= {fullStar}alt="star" />
-                                <img src="src/assets/Star.png" alt="star" />
-                                <img src="src/assets/Star.png" alt="star" />
-                                <img src="src/assets/Star.png" alt="star" /> */}
                             </p>
                         </div>
 
@@ -40,7 +35,7 @@ function Card({picture, location, price, starRating }){
                         </div>
 
                        <div className = "end">
-                            <img src="src/assets/logo.png" alt="" />
+                            <img src= {logo} alt="" />
                             <p>Soar far</p>
                         </div>
                     </div>
@@ -48,12 +43,4 @@ function Card({picture, location, price, starRating }){
     </>
     );
 }
-
-const destination = [
-    {
-        location: "Malta",
-        picture: "src/assets/Frame 8.jpg",
-        price: "$850"
-    }
-]
 export default Card;
