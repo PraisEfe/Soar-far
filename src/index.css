@@ -164,7 +164,7 @@ body{
   display: flex;
   gap: 24px;
   width: 100vw;
-  overflow: auto;
+  overflow: hidden;
   padding-left: 50px;
 }
 

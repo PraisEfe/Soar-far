@@ -1,6 +1,8 @@
+import fullStar from "./assets/Star.png";
+import halfStar from "./assets/Half-star.png";
+import emptyStar from "./assets/Empty-star.png"
 
-
-function Card({picture, location, price}){
+function Card({picture, location, price, starRating }){
 
 
     return(
@@ -11,11 +13,24 @@ function Card({picture, location, price}){
  
                         <div className = "location">  
                             <p className="visit">{location}</p>
-                            <p className="stars"><img src="src/assets/Star.png" alt="star" />
+                            <p className="stars">
+                                {Array.from({ length: 5}, (_, i) => {
+                                    if(starRating >= i + 1) {
+                                        return <img key = {i} src = {fullStar} alt = "full star"/>
+                                    } else if (starRating >= i + 0.5) {
+                                        return( 
+                                            <img key = {i} src = {halfStar} alt = "half star" />
+                                        );
+                                    } else {
+                                        return <img key = {i} src = {emptyStar} alt = "empty star" />
+                                    }
+                                })}
+
+                                {/* <img src={fullStar} alt="star" />
+                                <img src= {fullStar}alt="star" />
                                 <img src="src/assets/Star.png" alt="star" />
                                 <img src="src/assets/Star.png" alt="star" />
-                                <img src="src/assets/Star.png" alt="star" />
-                                <img src="src/assets/Star.png" alt="star" />
+                                <img src="src/assets/Star.png" alt="star" /> */}
                             </p>
                         </div>
 
