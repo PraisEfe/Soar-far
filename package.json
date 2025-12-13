@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://PraisEfe.github.io/Soar-far",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
